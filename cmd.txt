@@ -1,0 +1,3 @@
+cd /d C:\Users\EKERZABI\Educational Testing Service\MSGrp_EIR_SEL - Documents\06_Data and Analytics\EK Dashboard\DashboardDesign
+npm install
+npm run dev
